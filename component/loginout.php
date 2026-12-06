@@ -45,7 +45,7 @@ if(isset($_POST['btnLogin']))
   if($er == 0)
   {
   
-      $sql = "select id, fname, lname, email, type from users where (email = '".ms($email)."') and password = password('".$password."') and (type = '".ms($type)."')";
+      $sql = "select id, fname, lname, email, type from users where (email = '".ms($email)."') and password = password('".ms($password)."') and (type = '".ms($type)."')";
     
     $table = mysqli_query($cn, $sql);
     
